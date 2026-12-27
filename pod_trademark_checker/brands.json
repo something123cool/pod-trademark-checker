@@ -1,0 +1,789 @@
+{
+  "_note": "本地知名品牌/形象词库（人工整理，非官方数据）。common_word=true 表示该词本身是常用词，命中只提示复核语境，不直接判高风险。classes 为该品牌最相关的尼斯类别（不完整）。",
+  "brands": [
+    {
+      "category": "sports brand",
+      "classes": [
+        18,
+        25,
+        28,
+        35
+      ],
+      "mark": "Nike",
+      "owner": "Nike, Inc."
+    },
+    {
+      "category": "brand slogan",
+      "classes": [
+        25,
+        35
+      ],
+      "mark": "Just Do It",
+      "owner": "Nike, Inc."
+    },
+    {
+      "category": "sports brand",
+      "classes": [
+        18,
+        25,
+        28
+      ],
+      "mark": "Adidas",
+      "owner": "adidas AG"
+    },
+    {
+      "category": "sports brand",
+      "classes": [
+        18,
+        25,
+        28
+      ],
+      "common_word": true,
+      "mark": "Puma",
+      "owner": "PUMA SE"
+    },
+    {
+      "category": "sports brand",
+      "classes": [
+        25,
+        28
+      ],
+      "mark": "Reebok",
+      "owner": "Reebok International"
+    },
+    {
+      "category": "sports brand",
+      "classes": [
+        25
+      ],
+      "mark": "New Balance",
+      "owner": "New Balance Athletics"
+    },
+    {
+      "category": "sports brand",
+      "classes": [
+        25
+      ],
+      "mark": "Converse",
+      "owner": "Converse Inc. (Nike)"
+    },
+    {
+      "category": "sports brand",
+      "classes": [
+        25
+      ],
+      "common_word": true,
+      "mark": "Vans",
+      "owner": "Vans, Inc."
+    },
+    {
+      "category": "streetwear brand",
+      "classes": [
+        18,
+        25
+      ],
+      "common_word": true,
+      "mark": "Supreme",
+      "owner": "Chapter 4 Corp."
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Gucci",
+      "owner": "Guccio Gucci S.p.A."
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Louis Vuitton",
+      "owner": "Louis Vuitton Malletier"
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Chanel",
+      "owner": "Chanel, Inc."
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Hermes",
+      "owner": "Hermès International"
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Prada",
+      "owner": "Prada S.A."
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Balenciaga",
+      "owner": "Balenciaga"
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Burberry",
+      "owner": "Burberry Limited"
+    },
+    {
+      "category": "luxury brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Versace",
+      "owner": "Gianni Versace S.r.l."
+    },
+    {
+      "category": "fashion brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Calvin Klein",
+      "owner": "Calvin Klein Trademark Trust"
+    },
+    {
+      "category": "fashion brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Tommy Hilfiger",
+      "owner": "Tommy Hilfiger Licensing"
+    },
+    {
+      "category": "fashion brand",
+      "classes": [
+        18,
+        25
+      ],
+      "mark": "Ralph Lauren",
+      "owner": "Polo Ralph Lauren"
+    },
+    {
+      "category": "fashion brand",
+      "classes": [
+        25
+      ],
+      "mark": "Levi's",
+      "owner": "Levi Strauss & Co."
+    },
+    {
+      "category": "film / cartoon",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28,
+        41
+      ],
+      "mark": "Disney",
+      "owner": "Disney Enterprises"
+    },
+    {
+      "category": "cartoon character",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Mickey Mouse",
+      "owner": "Disney Enterprises"
+    },
+    {
+      "category": "cartoon character",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Minnie Mouse",
+      "owner": "Disney Enterprises"
+    },
+    {
+      "category": "film / comics",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Marvel",
+      "owner": "Marvel Characters, Inc."
+    },
+    {
+      "category": "comic character",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Spider-Man",
+      "owner": "Marvel Characters, Inc."
+    },
+    {
+      "category": "comic character",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Batman",
+      "owner": "DC Comics"
+    },
+    {
+      "category": "comic character",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Superman",
+      "owner": "DC Comics"
+    },
+    {
+      "category": "film & TV",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Star Wars",
+      "owner": "Lucasfilm Ltd."
+    },
+    {
+      "category": "film / books",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Harry Potter",
+      "owner": "Warner Bros."
+    },
+    {
+      "category": "film / books",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Hogwarts",
+      "owner": "Warner Bros."
+    },
+    {
+      "category": "game / cartoon",
+      "classes": [
+        16,
+        21,
+        25,
+        28
+      ],
+      "mark": "Pokemon",
+      "owner": "Nintendo / Creatures / GAME FREAK"
+    },
+    {
+      "category": "game character",
+      "classes": [
+        16,
+        21,
+        25,
+        28
+      ],
+      "mark": "Pikachu",
+      "owner": "Nintendo / Creatures / GAME FREAK"
+    },
+    {
+      "category": "video game",
+      "classes": [
+        9,
+        16,
+        25,
+        28,
+        41
+      ],
+      "mark": "Nintendo",
+      "owner": "Nintendo Co., Ltd."
+    },
+    {
+      "category": "game character",
+      "classes": [
+        9,
+        16,
+        25,
+        28
+      ],
+      "mark": "Super Mario",
+      "owner": "Nintendo Co., Ltd."
+    },
+    {
+      "category": "video game",
+      "classes": [
+        9,
+        16,
+        25,
+        28
+      ],
+      "mark": "Zelda",
+      "owner": "Nintendo Co., Ltd."
+    },
+    {
+      "category": "cartoon character",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Hello Kitty",
+      "owner": "Sanrio Company"
+    },
+    {
+      "category": "cartoon brand",
+      "classes": [
+        16,
+        18,
+        25,
+        28
+      ],
+      "mark": "Sanrio",
+      "owner": "Sanrio Company"
+    },
+    {
+      "category": "cartoon character",
+      "classes": [
+        16,
+        18,
+        21,
+        25,
+        28
+      ],
+      "mark": "Snoopy",
+      "owner": "Peanuts Worldwide"
+    },
+    {
+      "category": "cartoon character",
+      "classes": [
+        16,
+        21,
+        25,
+        28
+      ],
+      "mark": "Garfield",
+      "owner": "Paws, Inc."
+    },
+    {
+      "category": "cartoon character",
+      "classes": [
+        16,
+        21,
+        25,
+        28
+      ],
+      "mark": "SpongeBob",
+      "owner": "Viacom / Paramount"
+    },
+    {
+      "category": "cartoon",
+      "classes": [
+        16,
+        21,
+        25,
+        28
+      ],
+      "mark": "The Simpsons",
+      "owner": "20th Century Fox / Disney"
+    },
+    {
+      "category": "streaming",
+      "classes": [
+        9,
+        25,
+        41
+      ],
+      "mark": "Netflix",
+      "owner": "Netflix, Inc."
+    },
+    {
+      "category": "film & TV",
+      "classes": [
+        16,
+        21,
+        25,
+        28
+      ],
+      "mark": "Stranger Things",
+      "owner": "Netflix, Inc."
+    },
+    {
+      "category": "tech brand",
+      "classes": [
+        9,
+        25,
+        35,
+        41
+      ],
+      "common_word": true,
+      "mark": "Apple",
+      "owner": "Apple Inc."
+    },
+    {
+      "category": "tech brand",
+      "classes": [
+        9,
+        25
+      ],
+      "mark": "iPhone",
+      "owner": "Apple Inc."
+    },
+    {
+      "category": "tech brand",
+      "classes": [
+        9,
+        25
+      ],
+      "mark": "Samsung",
+      "owner": "Samsung Electronics"
+    },
+    {
+      "category": "tech brand",
+      "classes": [
+        9,
+        25,
+        35,
+        42
+      ],
+      "mark": "Google",
+      "owner": "Google LLC"
+    },
+    {
+      "category": "e-commerce / tech",
+      "classes": [
+        9,
+        16,
+        25,
+        35
+      ],
+      "common_word": true,
+      "mark": "Amazon",
+      "owner": "Amazon Technologies"
+    },
+    {
+      "category": "beverage brand",
+      "classes": [
+        21,
+        25,
+        32
+      ],
+      "mark": "Coca-Cola",
+      "owner": "The Coca-Cola Company"
+    },
+    {
+      "category": "beverage brand",
+      "classes": [
+        21,
+        25,
+        32
+      ],
+      "mark": "Pepsi",
+      "owner": "PepsiCo, Inc."
+    },
+    {
+      "category": "food brand",
+      "classes": [
+        21,
+        25,
+        30,
+        43
+      ],
+      "mark": "Starbucks",
+      "owner": "Starbucks Corporation"
+    },
+    {
+      "category": "food brand",
+      "classes": [
+        16,
+        21,
+        25,
+        43
+      ],
+      "mark": "McDonald's",
+      "owner": "McDonald's Corporation"
+    },
+    {
+      "category": "toy brand",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Lego",
+      "owner": "LEGO Juris A/S"
+    },
+    {
+      "category": "toy brand",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Barbie",
+      "owner": "Mattel, Inc."
+    },
+    {
+      "category": "toy brand",
+      "classes": [
+        16,
+        25,
+        28
+      ],
+      "mark": "Hot Wheels",
+      "owner": "Mattel, Inc."
+    },
+    {
+      "category": "sports league",
+      "classes": [
+        16,
+        25,
+        28,
+        41
+      ],
+      "mark": "NBA",
+      "owner": "NBA Properties"
+    },
+    {
+      "category": "sports league",
+      "classes": [
+        16,
+        25,
+        28,
+        41
+      ],
+      "mark": "NFL",
+      "owner": "NFL Properties"
+    },
+    {
+      "category": "sports league",
+      "classes": [
+        16,
+        25,
+        28,
+        41
+      ],
+      "mark": "MLB",
+      "owner": "MLB Advanced Media"
+    },
+    {
+      "category": "sports organization",
+      "classes": [
+        16,
+        25,
+        28,
+        41
+      ],
+      "mark": "FIFA",
+      "owner": "FIFA"
+    },
+    {
+      "category": "sports event",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Super Bowl",
+      "owner": "NFL Properties"
+    },
+    {
+      "category": "sports event",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Olympics",
+      "owner": "IOC / USOPC"
+    },
+    {
+      "category": "celebrity / singer",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Taylor Swift",
+      "owner": "Taylor Swift (TAS Rights Mgmt)"
+    },
+    {
+      "category": "celebrity / singer",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Beyonce",
+      "owner": "Beyoncé Knowles-Carter"
+    },
+    {
+      "category": "band",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "BTS",
+      "owner": "BigHit Music / HYBE"
+    },
+    {
+      "category": "band",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "The Beatles",
+      "owner": "Apple Corps Ltd."
+    },
+    {
+      "category": "band",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Metallica",
+      "owner": "Metallica"
+    },
+    {
+      "category": "band",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "common_word": true,
+      "mark": "Nirvana",
+      "owner": "Nirvana L.L.C."
+    },
+    {
+      "category": "band",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Pink Floyd",
+      "owner": "Pink Floyd Music"
+    },
+    {
+      "category": "band",
+      "classes": [
+        16,
+        25,
+        41
+      ],
+      "mark": "Grateful Dead",
+      "owner": "Grateful Dead Productions"
+    },
+    {
+      "category": "auto / motorcycle brand",
+      "classes": [
+        12,
+        18,
+        25
+      ],
+      "mark": "Harley-Davidson",
+      "owner": "H-D U.S.A., LLC"
+    },
+    {
+      "category": "car brand",
+      "classes": [
+        12,
+        25,
+        28
+      ],
+      "mark": "Jeep",
+      "owner": "FCA US LLC (Stellantis)"
+    },
+    {
+      "category": "car brand",
+      "classes": [
+        12,
+        18,
+        25,
+        28
+      ],
+      "mark": "Ferrari",
+      "owner": "Ferrari S.p.A."
+    },
+    {
+      "category": "car brand",
+      "classes": [
+        12,
+        18,
+        25,
+        28
+      ],
+      "mark": "Porsche",
+      "owner": "Dr. Ing. h.c. F. Porsche AG"
+    },
+    {
+      "category": "equipment brand",
+      "classes": [
+        7,
+        12,
+        25,
+        28
+      ],
+      "mark": "John Deere",
+      "owner": "Deere & Company"
+    },
+    {
+      "category": "media brand",
+      "classes": [
+        16,
+        18,
+        25,
+        41
+      ],
+      "mark": "Playboy",
+      "owner": "Playboy Enterprises"
+    }
+  ]
+}
