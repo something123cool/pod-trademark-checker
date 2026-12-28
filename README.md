@@ -120,13 +120,28 @@ sends nothing at all.
 The checker is MIT-licensed and free forever. If it saves your shop once,
 star the repo and tell another seller.
 
+## Hosted full version
+
+This repo is the free, open-source **single-phrase checker** (v0.1.0).
+The hosted full version adds, for sellers who need whole-shop coverage:
+
+- whole-shop **batch screening** (paste phrases or upload a CSV, ranked report)
+- **daily monitoring** against newly registered USPTO marks, with alerts
+- **artwork image check** (reads the words printed in your design)
+- **takedown appeal letter** generator
+- **shop-name check** (trademark risk + domain / handle availability)
+- searchable product picker (740+ products across all 45 USPTO classes)
+
+Free tier covers single checks, image check, appeal letters and name checks;
+Pro ($19/mo) adds 100-phrase batches and whole-shop monitoring with email
+alerts; Team ($49/mo) covers up to 5 shops. The hosted version is a separate
+closed-source service — this repo stays MIT and free.
+
 ## Roadmap
 
-- [ ] Batch checking — paste a list of phrases / upload a CSV
 - [ ] Listing copy audit — title + tags + backend keywords in one pass
 - [ ] Copycat / image-theft monitoring for your own bestsellers
 - [ ] EUIPO (EU) trademark lookup
-- [ ] Saved check history with exportable reports
 
 Ideas and false-positive reports welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
