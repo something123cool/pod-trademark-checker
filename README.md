@@ -125,6 +125,9 @@ star the repo and tell another seller.
 This repo is the free, open-source **single-phrase checker** (v0.1.0).
 The hosted full version adds, for sellers who need whole-shop coverage:
 
+- **full Etsy listing check** — title + 13 tags + description judged field
+  by field, safer title rewrite, ≤20-char tag replacements, Etsy
+  AI-disclosure policy check, EU/UK register links
 - whole-shop **batch screening** (paste phrases or upload a CSV, ranked report)
 - **daily monitoring** against newly registered USPTO marks, with alerts
 - **artwork image check** (reads the words printed in your design)
@@ -132,16 +135,17 @@ The hosted full version adds, for sellers who need whole-shop coverage:
 - **shop-name check** (trademark risk + domain / handle availability)
 - searchable product picker (740+ products across all 45 USPTO classes)
 
-Free tier covers single checks, image check, appeal letters and name checks;
-Pro ($19/mo) adds 100-phrase batches and whole-shop monitoring with email
-alerts; Team ($49/mo) covers up to 5 shops. The hosted version is a separate
+Free tier covers single checks, listing checks, image check, appeal letters
+and name checks. One-time whole-shop **audit** (no subscription): $9.99 for
+25 listings / $29 for 100. Pro ($19/mo) adds 100-phrase batches and
+whole-shop monitoring with email alerts; Ultra ($49/mo) covers up to 5 shops. The hosted version is a separate
 closed-source service — this repo stays MIT and free.
 
 ## Roadmap
 
-- [ ] Listing copy audit — title + tags + backend keywords in one pass
+- [x] Listing copy audit — title + 13 tags + description (hosted version)
 - [ ] Copycat / image-theft monitoring for your own bestsellers
-- [ ] EUIPO (EU) trademark lookup
+- [ ] EUIPO (EU) live lookup — API client ready, access approval pending; UK IPO has no public API (official links in hosted version)
 
 Ideas and false-positive reports welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
