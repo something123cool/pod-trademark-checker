@@ -6,7 +6,17 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 
 Free pre-listing trademark screening for print-on-demand sellers
-(Etsy, Printify, Amazon Merch, …). Type your design phrase, get back:
+(Etsy, Printify, Amazon Merch, …).
+
+**Live site: [SloganGuard — sloganguard.com](https://sloganguard.com)**
+(hosted full version, currently v0.5.2) — free single & full Etsy listing
+checks, whole-shop batch audit, artwork image text (OCR) check, daily
+monitoring with email alerts, takedown appeal letters and shop-name checks.
+Pro checkout is open ($19/month via Creem); Ultra and one-time audits are
+on a waitlist. This repo is the free open-source single-phrase checker
+(v0.1.0) plus the Windows EXE below.
+
+Type your design phrase, get back:
 
 - a **risk level** — No obvious hit / Low / Medium / High
 - the **matching live US trademarks** (owner, classes, serial/registration numbers)
@@ -36,8 +46,9 @@ related records still shown for a manual re-check before listing.
 
 ### Windows — download the EXE (no Python needed)
 
-1. Go to [Releases](https://github.com/something123cool/pod-trademark-checker/releases)
-   and download `pod-trademark-checker.exe`.
+1. Download the EXE directly:
+   [pod-trademark-checker.exe (v0.1.0)](https://github.com/something123cool/pod-trademark-checker/releases/download/v0.1.0/pod-trademark-checker.exe)
+   — or browse all [Releases](https://github.com/something123cool/pod-trademark-checker/releases).
 2. Double-click it. Your browser opens the checker page automatically.
 3. Keep the black console window open while you use it; close it to quit.
 
@@ -108,8 +119,11 @@ the main visual or brand name is where sellers get hurt. The advice line
 explains which case you are in.
 
 **Does it check images / stolen artwork?**
-Not yet — text only in v0.1.0. Copycat and image-theft monitoring is on the
-roadmap below.
+The open-source checker is text only. The hosted version at
+[sloganguard.com](https://sloganguard.com) reads the words printed in your
+artwork (OCR) and screens them, with the OCR text editable for re-checking.
+Wordless characters, logo shapes and stolen-artwork detection are not
+covered anywhere yet.
 
 **Is my phrase sent anywhere?**
 Only the queried terms go to the USPTO search endpoint (same as searching
@@ -123,27 +137,44 @@ star the repo and tell another seller.
 ## Hosted full version
 
 This repo is the free, open-source **single-phrase checker** (v0.1.0).
-The hosted full version adds, for sellers who need whole-shop coverage:
+The hosted full version — **[SloganGuard](https://sloganguard.com)**,
+currently v0.5.2 — adds, for sellers who need whole-shop coverage:
 
 - **full Etsy listing check** — title + 13 tags + description judged field
   by field, safer title rewrite, ≤20-char tag replacements, Etsy
-  AI-disclosure policy check, EU/UK register links
-- whole-shop **batch screening** (paste phrases or upload a CSV, ranked report)
-- **daily monitoring** against newly registered USPTO marks, with alerts
-- **artwork image check** (reads the words printed in your design)
-- **takedown appeal letter** generator
-- **shop-name check** (trademark risk + domain / handle availability)
-- searchable product picker (740+ products across all 45 USPTO classes)
+  AI-disclosure policy check, EU/UK/Canada register links
+- **judgment engine, not just exact spelling** — look-alike and sound-alike
+  variants, word-order swaps, spacing/digit variants, class relevance and
+  trademark-status weighting over a 4,000+ mark watchlist (including POD
+  trap words like Onesie / Velcro / Tiffany Blue), every hit with its reason
+- whole-shop **batch screening** — paste phrases or upload a CSV (Etsy-style
+  exports and header rows handled), ranked report, CSV + printable PDF
+- **daily monitoring** — free account with verified email; saved phrases are
+  re-checked daily against the latest USPTO data, risk changes are emailed
+  from hello@sloganguard.com; lists merge per product, phrases removable
+  one by one
+- **artwork image check** — OCR reads the words printed in your design
+  (editable, one-click re-check); wordless art is honestly out of scope
+- **takedown appeal letter** generator and **shop-name check**
+  (trademark risk + domain / handle availability)
+- searchable product picker (740+ products across all 45 USPTO classes),
+  real enforcement **cases**, accounts with check history, and legal pages
+  (terms / privacy / refund / disclaimer / contact)
 
-Free tier covers single checks, listing checks, image check, appeal letters
-and name checks. One-time whole-shop **audit** (no subscription): $9.99 for
-25 listings / $29 for 100. Pro ($19/mo) adds 100-phrase batches and
-whole-shop monitoring with email alerts; Ultra ($49/mo) covers up to 5 shops. The hosted version is a separate
-closed-source service — this repo stays MIT and free.
+Free tier covers single checks, listing checks, image check, appeal letters,
+name checks, 10-phrase batches and 10 monitored phrases. **Pro ($19/mo,
+checkout open via Creem)** adds 100-phrase batches, PDF reports and
+whole-shop monitoring with email alerts; Ultra ($49/mo, up to 5 shops) and
+one-time whole-shop **audits** ($9.99 / 25 listings, $29 / 100) are on a
+waitlist. The hosted version is a separate closed-source service — this
+repo stays MIT and free.
 
 ## Roadmap
 
 - [x] Listing copy audit — title + 13 tags + description (hosted version)
+- [x] Batch audit, image OCR check, appeal letters, shop-name check (hosted)
+- [x] Daily monitoring with email alerts + Pro checkout (hosted)
+- [ ] Etsy shop connection (bind shop, auto-poll listings) — needs Etsy app approval
 - [ ] Copycat / image-theft monitoring for your own bestsellers
 - [ ] EUIPO (EU) live lookup — API client ready, access approval pending; UK IPO has no public API (official links in hosted version)
 
@@ -166,7 +197,10 @@ Actions builds the Windows EXE and publishes it with notes from
 ---
 
 中文说明：给 POD/Etsy 卖家上架前做商标初筛的免费开源工具。输入设计文案，
-返回风险等级、命中的美国联邦商标和处理建议。Windows 用户去 Releases 下载
-exe 双击即可（不用装 Python）；也可以 `python3 check.py` 跑网页版或命令行。
-只查文字、只查美国联邦记录，是初筛、不是律师意见、不保证不侵权。
-后续规划：批量检查、listing 文案审计、盗图监控、欧盟商标查询。
+返回风险等级、命中的美国联邦商标和处理建议。Windows 用户直接下载
+[EXE](https://github.com/something123cool/pod-trademark-checker/releases/download/v0.1.0/pod-trademark-checker.exe)
+双击即可（不用装 Python）；也可以 `python3 check.py` 跑网页版或命令行。
+完整版在 [sloganguard.com](https://sloganguard.com)：整店批量审计、listing
+文案审计、图片文字 OCR 检查、每日监控邮件告警、申诉信、店名检查，Pro
+$19/月已开放收款。只查文字（图片只读图中文字）、以美国联邦记录为主，
+是初筛、不是律师意见、不保证不侵权。
