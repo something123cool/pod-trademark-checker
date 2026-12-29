@@ -9,8 +9,8 @@ Free pre-listing trademark screening for print-on-demand sellers
 (Etsy, Printify, Amazon Merch, …).
 
 **Live site: [SloganGuard — sloganguard.com](https://sloganguard.com)**
-(hosted full version, currently v0.7.1) — 1 free single check a day with
-no sign-up, free account for unlimited single checks, full Etsy listing
+(hosted full version, currently v0.7.1) — 3 free single checks a day
+with no sign-up, free account for unlimited single checks, full Etsy listing
 checks, batch audit, artwork image text (OCR) check, CSV watchlist daily
 monitoring with email alerts (import a shop export — no shop login),
 takedown appeal letters and shop-name checks. Pro checkout is open
