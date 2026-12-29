@@ -149,7 +149,8 @@ currently v0.5.2 — adds, for sellers who need whole-shop coverage:
   trap words like Onesie / Velcro / Tiffany Blue), every hit with its reason
 - whole-shop **batch screening** — paste phrases or upload a CSV (Etsy-style
   exports and header rows handled), ranked report, CSV + printable PDF
-- **daily monitoring** — free account with verified email; saved phrases are
+- **daily monitoring** — free account with verified email; import a shop
+  CSV export (title + tags columns) or paste phrases; saved phrases are
   re-checked daily against the latest USPTO data, risk changes are emailed
   from hello@sloganguard.com; lists merge per product, phrases removable
   one by one
@@ -164,7 +165,7 @@ currently v0.5.2 — adds, for sellers who need whole-shop coverage:
 Free tier covers single checks, listing checks, image check, appeal letters,
 name checks, 10-phrase batches and 10 monitored phrases. **Pro ($19/mo,
 checkout open via Creem)** adds 100-phrase batches, PDF reports and
-whole-shop monitoring with email alerts; Ultra ($49/mo, up to 5 shops) and
+CSV watchlist monitoring (title + tags imported from a shop export, up to 500 phrases) with email alerts; Ultra ($49/mo, up to 5 seats) and
 one-time whole-shop **audits** ($9.99 / 25 listings, $29 / 100) are on a
 waitlist. The hosted version is a separate closed-source service — this
 repo stays MIT and free.
@@ -174,7 +175,6 @@ repo stays MIT and free.
 - [x] Listing copy audit — title + 13 tags + description (hosted version)
 - [x] Batch audit, image OCR check, appeal letters, shop-name check (hosted)
 - [x] Daily monitoring with email alerts + Pro checkout (hosted)
-- [ ] Etsy shop connection (bind shop, auto-poll listings) — needs Etsy app approval
 - [ ] Copycat / image-theft monitoring for your own bestsellers
 - [ ] EUIPO (EU) live lookup — API client ready, access approval pending; UK IPO has no public API (official links in hosted version)
 
