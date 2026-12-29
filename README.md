@@ -26,19 +26,21 @@ Type your design phrase, get back:
 
 ## What it looks like
 
-Real screenshots of the web UI (same page the EXE opens):
+Real screenshots — first the hosted full version, then results from
+this open-source checker (the page the EXE opens):
 
-**1. Enter your design phrase, pick the product, click Check**
+**1. Hosted full version — [sloganguard.com](https://sloganguard.com)
+(v0.7.1)**: screen a phrase free, or audit the whole shop.
 
-![Home page with phrase input](docs/screenshot-home.png)
+![SloganGuard home page, hosted v0.7.1](docs/screenshot-home.png)
 
-**2. High-risk result** — `Just Do It Like Nike` on a T-shirt:
+**2. High-risk result** (open-source checker) — `Just Do It Like Nike` on a T-shirt:
 risk level **High**, the brand hits, matching live USPTO marks with
 owners/classes/serial numbers, and the advice "Do not list it."
 
 ![High-risk result for Just Do It Like Nike](docs/screenshot-high-risk.png)
 
-**3. No-obvious-hit result** — `Coffee And Plants Make Me Happy`:
+**3. No-obvious-hit result** (open-source checker) — `Coffee And Plants Make Me Happy`:
 no obvious conflict in the built-in list or USPTO federal records,
 related records still shown for a manual re-check before listing.
 
@@ -140,7 +142,7 @@ star the repo and tell another seller.
 
 This repo is the free, open-source **single-phrase checker** (v0.1.0).
 The hosted full version — **[SloganGuard](https://sloganguard.com)**,
-currently v0.5.2 — adds, for sellers who need whole-shop coverage:
+currently v0.7.1 — adds, for sellers who need whole-shop coverage:
 
 - **full Etsy listing check** — title + 13 tags + description judged field
   by field, safer title rewrite, ≤20-char tag replacements, Etsy
