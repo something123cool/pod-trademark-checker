@@ -169,9 +169,10 @@ currently v0.7.1 — adds, for sellers who need whole-shop coverage:
 Free tier covers single checks, listing checks, image check, appeal letters,
 name checks, 10-phrase batches and 10 monitored phrases. **Pro ($19/mo,
 checkout open via Creem)** adds 100-phrase batches, PDF reports and
-CSV watchlist monitoring (title + tags imported from a shop export, up to 500 phrases) with email alerts; Ultra ($49/mo, up to 5 seats) and
+CSV watchlist monitoring (title + tags imported from a shop export, up to 500 phrases) with email alerts; Ultra ($49/mo) and
 one-time whole-shop **audits** ($9.99 / 25 listings, $29 / 100) are on a
-waitlist. The hosted version is a separate closed-source service — this
+waitlist (not on sale yet). Product updates are posted at
+[sloganguard.com/updates](https://sloganguard.com/updates). The hosted version is a separate closed-source service — this
 repo stays MIT and free.
 
 ## Roadmap
