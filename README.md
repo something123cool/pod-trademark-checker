@@ -13,9 +13,12 @@ Free pre-listing trademark screening for print-on-demand sellers
 with no sign-up, free account for unlimited single checks, full Etsy listing
 checks, batch audit, artwork image text (OCR) check, CSV watchlist daily
 monitoring with email alerts (import a shop export — no shop login),
-takedown appeal letters and shop-name checks. Pro checkout is open
-($19/month via Creem); Ultra and one-time Audit 25/100 packs are on a
-waitlist until checkout is configured. This repo is the free open-source
+takedown appeal letters and shop-name checks. Pro ($19/month) and Ultra
+($49/month — 500-phrase batches, 2,500-phrase monitoring, 5 team seats
+with shared watchlists and alert routing, check-log CSV export, priority
+support) checkout are open via Creem; one-time Audit 25/100 packs are
+still on a waitlist. Example phrases on the home page don't use up a
+free check. This repo is the free open-source
 single-phrase checker (v0.1.0) plus the Windows EXE below.
 
 Type your design phrase, get back:
@@ -169,9 +172,13 @@ currently v0.7.1 — adds, for sellers who need whole-shop coverage:
 Free tier covers single checks, listing checks, image check, appeal letters,
 name checks, 10-phrase batches and 10 monitored phrases. **Pro ($19/mo,
 checkout open via Creem)** adds 100-phrase batches, PDF reports and
-CSV watchlist monitoring (title + tags imported from a shop export, up to 500 phrases) with email alerts; Ultra ($49/mo) and
-one-time whole-shop **audits** ($9.99 / 25 listings, $29 / 100) are on a
-waitlist (not on sale yet). Product updates are posted at
+CSV watchlist monitoring (title + tags imported from a shop export, up to 500 phrases) with email alerts. **Ultra ($49/mo,
+checkout open)** is for multi-shop operators and small teams: 500-phrase
+batches, 2,500 monitored phrases, 5 seats sharing one watchlist with
+risk-change alerts routed to every seat, check-log CSV export, and
+priority support with catalog-migration onboarding. One-time whole-shop
+**audits** ($9.99 / 25 listings, $29 / 100) are still on a waitlist
+(not on sale yet). Product updates are posted at
 [sloganguard.com/updates](https://sloganguard.com/updates). The hosted version is a separate closed-source service — this
 repo stays MIT and free.
 
@@ -207,5 +214,6 @@ Actions builds the Windows EXE and publishes it with notes from
 双击即可（不用装 Python）；也可以 `python3 check.py` 跑网页版或命令行。
 完整版在 [sloganguard.com](https://sloganguard.com)：整店批量审计、listing
 文案审计、图片文字 OCR 检查、每日监控邮件告警、申诉信、店名检查，Pro
-$19/月已开放收款。只查文字（图片只读图中文字）、以美国联邦记录为主，
+$19/月、Ultra $49/月（500 批量、2,500 监控、5 席位共享）已开放收款。
+只查文字（图片只读图中文字）、以美国联邦记录为主，
 是初筛、不是律师意见、不保证不侵权。
